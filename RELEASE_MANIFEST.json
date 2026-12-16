@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "wm_latent_model.pth",
+      "run": "wm_latent",
+      "sha256": "c760cc93c18b9239d7f14c7bccb7e4881561d7ec01261fa696823bc94fa5a28b",
+      "bytes": 6528460
+    }
+  ]
+}

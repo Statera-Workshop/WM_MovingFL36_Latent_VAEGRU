@@ -1,0 +1,32 @@
+{
+  "model": "wm_latent_s779",
+  "group": "WM",
+  "stage": "S-train",
+  "metric": "rollout_skill_vs_copy",
+  "value": 0.6402837263506831,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.0
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-16 14:27:54",
+  "extra": {
+    "item": "Latent_Dynamics_Model",
+    "params": 1630369,
+    "data": "Moving-FL36 64x64, 10 frames",
+    "steps": 48446,
+    "train_min": 70.0,
+    "eval_mse_model": 390.78499,
+    "eval_mse_copy_last": 1086.37006,
+    "eval_skill": 0.64028,
+    "peak_vram_gb": 1.38,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 22.01786629647681,
+  "last10_loss": 12.797553798957466,
+  "steps": 48446,
+  "gpu_h": 1.167,
+  "end": "2026-12-16 15:37:55"
+}
