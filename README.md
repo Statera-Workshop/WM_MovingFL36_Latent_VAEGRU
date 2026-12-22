@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| Latent_Dynamics_Model | M04 prediction.world_dynamics | self_supervised (reconstruction + latent prediction) | from_scratch | pass | 0.638 mean over 6 seeds (range 0.627 - 0.646) |
+| Latent_Dynamics_Model | M04 prediction.world_dynamics | self_supervised (reconstruction + latent prediction) | from_scratch | pass | 0.639 mean over 8 seeds (range 0.627 - 0.646) |
 
 ## Method
 
@@ -26,6 +26,8 @@ Paper: Latent dynamics models as in World Models (Ha & Schmidhuber 2018, arXiv:1
 | wm_latent_s780 | 780 | pass | rollout_skill_vs_copy | 0.635 | 24.513 -> 12.941 | 1.17 | eval_skill=0.635, eval_mse_model=396.640, eval_mse_copy_last=1086.370, steps=47890, peak_vram_gb=1.380, params=1630369 |
 | wm_latent_s781 | 781 | pass | rollout_skill_vs_copy | 0.641 | 22.366 -> 12.832 | 1.17 | eval_skill=0.641, eval_mse_model=390.154, eval_mse_copy_last=1086.370, steps=49310, peak_vram_gb=1.380, params=1630369 |
 | wm_latent_s782 | 782 | pass | rollout_skill_vs_copy | 0.627 | 21.970 -> 12.920 | 1.17 | eval_skill=0.627, eval_mse_model=405.355, eval_mse_copy_last=1086.370, steps=49478, peak_vram_gb=1.380, params=1630369 |
+| wm_latent_s783 | 783 | pass | rollout_skill_vs_copy | 0.640 | 21.229 -> 12.761 | 1.17 | eval_skill=0.640, eval_mse_model=390.685, eval_mse_copy_last=1086.370, steps=49368, peak_vram_gb=1.380, params=1630369 |
+| wm_latent_s784 | 784 | pass | rollout_skill_vs_copy | 0.646 | 25.845 -> 12.844 | 1.17 | eval_skill=0.646, eval_mse_model=384.095, eval_mse_copy_last=1086.370, steps=48401, peak_vram_gb=1.380, params=1630369 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
